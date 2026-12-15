@@ -38,7 +38,7 @@ button{font:inherit}
 .sec-tinta h2,.sec-tinta h3{color:#fff}
 
 /* Tipografia */
-h1,h2,h3,.display{overflow-wrap:break-word;hyphens:manual;font-family:var(--display);color:var(--tinta);text-transform:uppercase;font-weight:700;letter-spacing:.01em;margin:0;font-synthesis:none}
+h1,h2,h3,.display{overflow-wrap:normal;word-break:normal;hyphens:manual;font-family:var(--display);color:var(--tinta);text-transform:uppercase;font-weight:700;letter-spacing:.01em;margin:0;font-synthesis:none}
 h1{font-size:clamp(56px,9vw,124px);line-height:.9}
 h2{font-size:clamp(40px,6vw,76px);line-height:.92}
 h3{font-size:clamp(24px,2.4vw,30px);line-height:1}
@@ -472,3 +472,5 @@ dialog.perfil::backdrop{background:rgba(10,8,25,.55);backdrop-filter:blur(4px)}
 .cookies p{margin:0 0 12px;color:#000}
 .cookies div{display:flex;gap:8px;justify-content:flex-end}
 @media (max-width:560px){.cookies{left:12px;right:12px;bottom:12px;max-width:none}}
+
+@media (max-width:420px){h1,h2,h3,.display{overflow-wrap:break-word}}

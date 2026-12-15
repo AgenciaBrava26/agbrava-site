@@ -24,8 +24,8 @@
     burger.setAttribute('aria-expanded', on);
   });
 
-  // Formulários Netlify (envio sem sair da página)
-  document.querySelectorAll('form[data-netlify]').forEach(function(form){
+  // Formulários do site → Central Brava (envio sem sair da página)
+  Array.prototype.filter.call(document.querySelectorAll('form'), function(f){ return !!f.querySelector('input[name="form-name"]'); }).forEach(function(form){
     form.addEventListener('submit', function(e){
       e.preventDefault();
       var ok=form.querySelector('.form-ok'), erro=form.querySelector('.form-erro'), btn=form.querySelector('button[type=submit]');
