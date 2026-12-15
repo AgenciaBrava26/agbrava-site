@@ -124,6 +124,7 @@
             erro.classList.add('on');
           }
           if(btn){ btn.disabled=false; btn.removeAttribute('aria-busy'); btn.textContent=btn.dataset.txt; }
+          if(erro){ erro.setAttribute('tabindex','-1'); erro.focus(); }
         });
     });
   });
